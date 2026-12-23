@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1011873254584",
+    "project_id": "fast-enhancement",
+    "storage_bucket": "fast-enhancement.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1011873254584:android:5e8b7871850d0698e6384d",
+        "android_client_info": {
+          "package_name": "com.example.enhancementmodule"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAPfS98K4nWxOCZjIjatrSPTQd6LiQSUJM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

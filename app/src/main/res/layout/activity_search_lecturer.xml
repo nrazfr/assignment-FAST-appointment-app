@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#6070C6"
+    android:padding="16dp">
+
+
+    <EditText
+        android:id="@+id/search_lecturer_name"
+        android:layout_width="395dp"
+        android:layout_height="110dp"
+        android:hint="Enter lecturer's name"
+        android:inputType="textPersonName" />
+
+    <Button
+        android:id="@+id/btn_search_lecturer"
+        android:layout_width="395dp"
+        android:layout_height="75dp"
+        android:layout_below="@id/search_lecturer_name"
+        android:layout_marginTop="8dp"
+        android:text="Search" />
+
+    <TextView
+        android:id="@+id/lecturer_info"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/btn_search_lecturer"
+        android:layout_marginTop="16dp"
+        android:text="Lecturer Info:"
+        android:visibility="visible" />
+
+    <ListView
+        android:id="@+id/lecturer_times_list"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/lecturer_info"
+        android:layout_marginTop="-24dp"
+        android:divider="@android:color/darker_gray"
+        android:dividerHeight="0.5dp"
+        android:visibility="visible" />
+
+</RelativeLayout>

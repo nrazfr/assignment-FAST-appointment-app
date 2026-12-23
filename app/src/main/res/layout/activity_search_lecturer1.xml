@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.drawerlayout.widget.DrawerLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/drawer"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="com.example.enhancementmodule.activities.SearchLecturerActivity">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="0dp"
+        android:layout_marginVertical="0dp"
+        android:layout_marginTop="@dimen/_20ssp"
+        android:background="@drawable/background_menu">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:layout_marginTop="@dimen/_10ssp">
+
+            <!-- Toolbar with a RelativeLayout for the menu button -->
+
+            <!-- TextView for the title -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:layout_marginStart="@dimen/_10ssp"
+                android:layout_marginEnd="@dimen/_10ssp"
+                android:text="Search Lecturer Name "
+                android:textColor="@color/primary_text"
+                android:textSize="20dp"
+                android:textStyle="bold" />
+
+            <!-- EditText for the search function -->
+            <EditText
+                android:id="@+id/searchSlots"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="15dp"
+                android:layout_marginTop="20dp"
+                android:background="@drawable/input_style"
+                android:drawableRight="@drawable/searchicon"
+                android:drawablePadding="5dp"
+                android:elevation="20dp"
+                android:hint="Search"
+                android:paddingLeft="15dp"
+                android:textColor="@color/primary_text"
+                android:textColorHint="@color/primary"
+                android:textSize="20dp" />
+
+            <!-- HorizontalScrollView for the category cards -->
+            <HorizontalScrollView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:scrollbars="none">
+
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal">
+
+                    <!-- CardView placeholders -->
+                    <!-- Please replace these with actual content or generate them dynamically in your Java/Kotlin code -->
+                    <androidx.cardview.widget.CardView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="5dp"
+                        app:cardCornerRadius="20dp"
+                        app:cardElevation="20dp">
+
+                        <!-- Content inside the CardView -->
+                    </androidx.cardview.widget.CardView>
+
+                    <!-- Add more CardViews as needed -->
+
+                </LinearLayout>
+            </HorizontalScrollView>
+
+            <!-- TextView for the "Lecturer" section title -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="10dp"
+                android:layout_marginStart="@dimen/_10ssp"
+                android:layout_marginTop="10dp"
+                android:layout_marginEnd="@dimen/_10ssp"
+                android:text="Available Slots"
+                android:textColor="@color/primary_dark"
+                android:textSize="20dp"
+                android:textStyle="bold" />
+
+            <!-- ListView to display lecturers -->
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/recyclerViewLecturers"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/_10ssp"
+                android:layout_marginStart="@dimen/_10ssp"
+                android:layout_marginEnd="@dimen/_10ssp"
+                android:scrollbars="vertical" />
+
+            <Button
+                android:id="@+id/btn_request_another_time"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="20dp"
+                android:background="#FF6200EE"
+                android:elevation="4dp"
+                android:text="Request Another Time"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"/>
+
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <!-- NavigationView for the side menu -->
+    <com.google.android.material.navigation.NavigationView
+        android:id="@+id/navigationview"
+        android:layout_width="wrap_content"
+        android:layout_height="match_parent"
+        android:layout_gravity="start"
+        android:background="#9C27B0"
+        app:headerLayout="@layout/header_layout"
+        app:itemIconTint="@color/white"
+        app:itemTextColor="@color/white" />
+
+
+</androidx.drawerlayout.widget.DrawerLayout>
